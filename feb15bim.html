@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>15 Februari - Bima</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f2027;
+  color: #eaeaea;
+  overflow: hidden;
+}
+
+/* Splash Screen */
+#splash {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+  animation: fadeOut 1s ease forwards;
+  animation-delay: 2.5s;
+}
+
+#splash h1 {
+  font-size: 48px;
+  letter-spacing: 4px;
+  color: #7dd3fc;
+  animation: pulse 1.5s infinite;
+}
+
+#splash p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+@keyframes pulse {
+  0% { opacity: .3; }
+  50% { opacity: 1; }
+  100% { opacity: .3; }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* Content */
+#content {
+  opacity: 0;
+  animation: show 1s ease forwards;
+  animation-delay: 3s;
+  padding: 60px 20px;
+}
+
+@keyframes show {
+  to { opacity: 1; }
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: rgba(0,0,0,.6);
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0,0,0,.7);
+  backdrop-filter: blur(6px);
+}
+
+h2 {
+  text-align: center;
+  color: #7dd3fc;
+  letter-spacing: 2px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.quote {
+  background: rgba(125,211,252,.1);
+  padding: 18px;
+  border-left: 5px solid #7dd3fc;
+  margin: 25px 0;
+  font-style: italic;
+  color: #cfefff;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #9ca3af;
+  font-size: 14px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  padding-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Splash -->
+<div id="splash">
+  <h1>BIMA</h1>
+  <p>15 Februari</p>
+</div>
+
+<!-- Main -->
+<div id="content">
+  <div class="container">
+
+    <h2>15 Februari</h2>
+
+    <p>
+      Ini cerita tentang gw yang lagi PDKT sama adalah pokoknya.
+      awalnya biasa aja, sampe akhirnya dia yang mulai duluan ngechat,mungkin mau ngetes.
+      dari situ, perasaan gw mulai berubah dan yakin bisa dapetin.
+    </p>
+
+    <p>
+      Kadang dia perhatian, kadang juga cuek.
+      Kadang chat panjang, kadang ilang berjam-jam.
+      bikin gw mikir: “dia sebenernya serius nggak sih sama gw?”
+    </p>
+
+    <div class="quote">
+      “dia datang duluan, tapi gw yang kebanyakan mikir.”
+    </div>
+
+    <p>
+      Gw ngerasa ada sinyal, tapi nggak berani yakin.
+      takut kegeeran.
+      takut salah nangkep.
+      takut berharap terlalu tinggi.
+    </p>
+
+    <p>
+      tapi di sisi lain, gw seneng tiap ada notif dari dia.
+      senyum sendiri.
+      nungguin balesan.
+      pura-pura cuek, padahal peduli.
+    </p>
+
+    <div class="quote">
+      “PDKT itu bukan soal seberapa sering chat,
+      tapi seberapa tulus nungguin.”
+    </div>
+
+    <p>
+      sekarang gw cuma jalanin aja.
+      nikmatin prosesnya.
+      kalo emang jodoh, bakal dekat.
+      kalau nggak, setidaknya gue pernah berani suka.
+      “dia datang duluan, tapi gw yang kebanyakan mikir.”
+      <div class="quote">
+      TAPI KALO GW UDAH HILANG KESABARAN GW PELET NTAR
+      </p>
+      
+    <footer>
+      Penulis: <b>Bima</b><br>
+      15 Februari 2026
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>
